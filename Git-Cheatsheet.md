@@ -8,7 +8,8 @@ Force delete a branch.
 git branch -D branch_name
 ```
 
-See graph of commits and branches.
+See graph of all commits and branches.
 ```bash
+git fetch
 git log --graph --oneline --decorate
 ```
