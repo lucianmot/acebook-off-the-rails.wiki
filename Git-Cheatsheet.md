@@ -21,7 +21,7 @@ git merge master
 ```
 </details>
 
-<details><summary> As an Acebook Developer, I want to tidy up after I've finished with feature branches, so that they don't clutter up my laptop and GitHub.<summary>
+<details><summary> As an Acebook Developer, I want to tidy up after I've finished with feature branches, so that they don't clutter up my laptop and GitHub.</summary>
 
 Fetch with Prune - Tidy up local git branch refs. Delete refs to branches that don't exist on the remote.
 Delete Local Branch - Get rid of any branches locally you don't need any more.
