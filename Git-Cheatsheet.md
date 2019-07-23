@@ -3,7 +3,7 @@
 During our time working on Acebook at Makers, we've all learned a lot about version control, via git. Here is a runthough of all the git knowledge we've built up.
 
 
-### As an Acebook Developer, I want to make sure other developers' merged code changes are included in my feature branch locally, so that I reduce the risk of merge conflicts when I've finished the work on my branch.
+<details><summary>### As an Acebook Developer, I want to make sure other developers' merged code changes are included in my feature branch locally, so that I reduce the risk of merge conflicts when I've finished the work on my branch.</summary>
 
 There are two ways to achive this:
 
@@ -19,7 +19,7 @@ git pull
 git checkout <feature branch>
 git merge master
 ```
-
+</details>
 
 ### As an Acebook Developer, I want to tidy up after I've finished with feature branches, so that they don't clutter up my laptop and GitHub.
 
