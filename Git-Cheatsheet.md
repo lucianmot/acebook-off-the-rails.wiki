@@ -3,6 +3,7 @@
 During our time working on Acebook at Makers, we've all learned a lot about version control, via git. Here is a runthough of all the git knowledge we've built up.
 
 
+
 <details><summary> As an Acebook Developer, I want to make sure other developers' merged code changes are included in my feature branch locally, so that I reduce the risk of merge conflicts when I've finished the work on my branch.</summary>
 
 There are two ways to achive this:
